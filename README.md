@@ -45,6 +45,7 @@ Maintained by [DataRoutine.work](https://dataroutine.work/). Every formula here 
 | [SUMIF in VBA: WorksheetFunction.SumIf Example](https://dataroutine.work/sum-if-vba/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=SUMIF($C$2:$C$9,"Shoes",$D$2:$D$9)` |
 | [SUMIF with Multiple AND Conditions in Excel](https://dataroutine.work/sumif-multiple-and-conditions-excel/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=SUMIFS($D$2:$D$100,$B$2:$B$100,"Electronics",$C$2:$C$100,">500")` |
 | [Two-Way Lookup in Excel (Row and Column Match)](https://dataroutine.work/two-way-lookup-in-excel/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=IFNA(INDEX($B$2:$E$7,MATCH($H$2,$A$2:$A$7,0),MATCH($H$3,$B$1:$E$1,0)),"Not found")` |
+| [VLOOKUP From Another Sheet in Excel](https://dataroutine.work/vlookup-from-another-sheet/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=IFNA(VLOOKUP($A2,Prices!$A$2:$D$500,3,FALSE),"Not in price list")` |
 | [VLOOKUP with 2 Criteria in Excel](https://dataroutine.work/vlookup-with-2-criteria/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=INDEX($D$2:$D$100,MATCH(1,($A$2:$A$100=G2)*($B$2:$B$100=H2),0))` |
 | [Zero-Based Budget Spreadsheet in Excel (Free Formula)](https://dataroutine.work/zero-based-budget-spreadsheet-excel/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=ROUND($B$2-SUM($C$5:$C$30),2)` |
 
@@ -65,6 +66,7 @@ Maintained by [DataRoutine.work](https://dataroutine.work/). Every formula here 
 | [How to Do a Lookup in Google Sheets](https://dataroutine.work/google-sheet-lookup/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=VLOOKUP(A2,$F$2:$H$50,3,FALSE)` |
 | [How to Find Duplicates in Google Sheets with a Formula](https://dataroutine.work/google-sheets-duplicate-formula/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=IF(COUNTIF($B$2:$B$100,B2)>1,"Duplicate","")` |
 | [How to Highlight Duplicates in Google Sheets](https://dataroutine.work/google-sheets-highlight-duplicates-conditional-formatting/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=AND(B2"",COUNTIF($B$2:$B$100,B2)>1)` |
+| [How to Split a Cell in Google Sheets (SPLIT Formula)](https://dataroutine.work/split-a-cell-in-google-sheets/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=SPLIT(A2, " \| ", FALSE, FALSE)` |
 | [How to Split Text to Columns in Google Sheets](https://dataroutine.work/split-text-to-columns-google-sheets/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=ARRAYFORMULA(SPLIT(A2:A100, ", ", FALSE))` |
 | [How to Sum a Range in Google Sheets](https://dataroutine.work/sum-range-google-sheets/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=SUM(D2:D7)` |
 | [How to Use IFERROR in Google Sheets](https://dataroutine.work/iferror-google-sheets/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks) | `=IFERROR(VLOOKUP(A2,$E$2:$F$200,2,0),"Not found")` |
@@ -94,6 +96,8 @@ Maintained by [DataRoutine.work](https://dataroutine.work/). Every formula here 
 - [Does Excel Have a QUERY Function Like Google Sheets?](https://dataroutine.work/query-function-excel-equivalent/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks)
 - [EOMONTH in Tableau: There Isn't One, Here's the Fix](https://dataroutine.work/eomonth-tableau/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks)
 - [Google Apps Script for Docs: What Excel Users Need to Know](https://dataroutine.work/google-apps-script-doc-vs-excel-automation/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks)
+- [Google Apps Script for Google Forms: What It Can Do](https://dataroutine.work/google-apps-script-for-google-forms/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks)
+- [Google Apps Script Web App: Build One or Use Excel?](https://dataroutine.work/google-apps-script-web-app-excel-alternative/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks)
 - [Google Sheets Conditional Formatting: What It Can't Do](https://dataroutine.work/google-sheets-conditional-formatting-limits-helper-column/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks)
 - [Google Sheets Functions: Which Ones Actually Matter](https://dataroutine.work/google-sheets-functions-overview/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks)
 - [Google Sheets vs Excel: Which Should You Use?](https://dataroutine.work/google-sheets-vs-excel/?utm_source=github&utm_medium=cheatsheet&utm_campaign=backlinks)
